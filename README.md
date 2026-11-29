@@ -24,3 +24,4 @@ VALIDATION INSTRUCTIONS (on softmax chron):
 - Run time series split (like k-fold but increases amount per training per fold) on the 80 to find best model, and run beam search on train to find best feature combo
 - Run on train to get train accuracy.
 - Run best model on test for accuracy.
+- Play around with threshold adjustments see if it increases accuracy for both.
