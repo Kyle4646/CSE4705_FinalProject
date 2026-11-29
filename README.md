@@ -16,3 +16,11 @@ TODO:
 - Data cleaning process (on doc) (ALL)
 - Run BN and Softmax Regression and see best model for both. (ALL)
 - Literature Review (Kyle can do)
+
+VALIDATION INSTRUCTIONS:
+
+- Load DEMO data
+- Split 80/20 s.t 20 on newest data.
+- Run k-fold on the 80 to find best model, and run beam search on train to find best feature combo
+- Run on train to get train accuracy.
+- Run best model on test for accuracy.
