@@ -1,7 +1,7 @@
 League,Model,CV Accuracy,Fold Accuracies
-Bundesliga 1,naive_bayes,0.5012,"[0.501, 0.48, 0.523]"
-Bundesliga 1,tan,0.486,"[0.506, 0.465, 0.487]"
-Bundesliga 1,hill_climb,0.4628,"[0.46, 0.451, 0.477]"
-Bundesliga 2,naive_bayes,0.4444,"[0.417, 0.475, 0.441]"
-Bundesliga 2,tan,0.4213,"[0.391, 0.453, 0.42]"
-Bundesliga 2,hill_climb,0.4317,"[0.434, 0.432, 0.429]"
+Bundesliga 1,naive_bayes,0.493,"[0.493, 0.474, 0.512]"
+Bundesliga 1,tan,0.4734,"[0.469, 0.451, 0.5]"
+Bundesliga 1,hill_climb,0.4679,"[0.46, 0.477, 0.467]"
+Bundesliga 2,naive_bayes,0.4535,"[0.44, 0.474, 0.447]"
+Bundesliga 2,tan,0.4163,"[0.365, 0.458, 0.426]"
+Bundesliga 2,hill_climb,0.4318,"[0.43, 0.437, 0.428]"

@@ -1,3 +1,3 @@
 League,Model,Train Acc,Test Acc,Test Baseline,Improvement (pts),Best Draw Weight,Test Acc (best w)
-Bundesliga 1,naive_bayes,0.512,0.488,0.3947,9.33,1.1,0.4856
-Bundesliga 2,naive_bayes,0.4455,0.4498,0.4569,-0.72,1.0,0.4498
+Bundesliga 1,naive_bayes,0.5182,0.4895,0.4028,8.67,1.1,0.4871
+Bundesliga 2,naive_bayes,0.4517,0.4362,0.4687,-3.25,1.0,0.4362
